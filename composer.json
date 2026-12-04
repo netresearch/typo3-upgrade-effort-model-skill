@@ -27,7 +27,7 @@
         "ai-agent-skill": "skills/typo3-upgrade-effort-model/SKILL.md"
     },
     "support": {
-        "issues": "https://github.com/netresearch/typo3-upgrade-effort-model-skill/issues",
-        "source": "https://github.com/netresearch/typo3-upgrade-effort-model-skill"
+        "issues": "https://github.com/lufox-digital/typo3-upgrade-effort-model-skill/issues",
+        "source": "https://github.com/lufox-digital/typo3-upgrade-effort-model-skill"
     }
 }
