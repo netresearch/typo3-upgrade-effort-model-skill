@@ -64,7 +64,7 @@ Multiply by team calibration factor (typically 0.6–1.4).
 - `typo3-extension-upgrade-skill` — performs the upgrade
 - `typo3-project-upgrade-skill` — deployed-project upgrade
 
-For Netresearch-internal calibration with historical project data, see `coding-ai/typo3-upgrade-estimator-skill` (consumes this model).
+For Lufox-internal calibration with historical project data, see `coding-ai/typo3-upgrade-estimator-skill` (consumes this model).
 
 ## References
 

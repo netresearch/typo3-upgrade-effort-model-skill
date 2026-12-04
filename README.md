@@ -54,7 +54,7 @@ The skill walks the 7-phase workflow and produces an effort range per extension 
 - `typo3-extension-upgrade-skill` — performs the upgrade after the estimate
 - `typo3-project-upgrade-skill` — deployed-project upgrade workflow
 
-For Netresearch-internal use with historical-data calibration, see `coding-ai/typo3-upgrade-estimator-skill` (which consumes this model).
+For Lufox-internal use with historical-data calibration, see `coding-ai/typo3-upgrade-estimator-skill` (which consumes this model).
 
 ## Contributing
 
@@ -100,11 +100,11 @@ A failure names the file and the rule: an `MD…` rule for markdownlint, a yamll
 
 This repository follows the Lufox organisation policies:
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): ownership, roles, and how decisions are made and disputes resolved.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): thresholds, deadlines and the exception process for dependency (SCA) and static analysis (SAST) findings.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management): how CI and release credentials are stored, accessed and rotated.
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md): who holds administrative and write access to this repository and the organisation.
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md): ownership, roles, and how decisions are made and disputes resolved.
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): thresholds, deadlines and the exception process for dependency (SCA) and static analysis (SAST) findings.
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management): how CI and release credentials are stored, accessed and rotated.
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md): who holds administrative and write access to this repository and the organisation.
 
 The security assurance case for this skill (threat model, trust boundaries, countermeasures and limits) is in [`docs/SECURITY-ASSURANCE.md`](docs/SECURITY-ASSURANCE.md).
 
@@ -115,7 +115,7 @@ Checks that run on pull requests in this repository:
 - DCO: every commit carries a `Signed-off-by` trailer.
 - CodeQL (the `codeql` job of `security.yml`) analyses the GitHub Actions workflows with the `security-and-quality` query suite.
 - CodeRabbit (a GitHub App configured for the organisation, not a workflow file) reviews pull requests and reports a `CodeRabbit` status; it is not a required check.
-- Security (`security.yml`, on pull requests into `main` and pushes to `main`): Betterleaks secret scanning, zizmor workflow analysis, dependency review (pull requests only), and `composer audit` with an Opengrep SAST scan (`--config auto`; which findings fail the check is set by the [organisation rule](https://github.com/netresearch/.github/blob/main/SECURITY.md#static-analysis-sast)). GitHub secret scanning with push protection is also enabled for this repository.
+- Security (`security.yml`, on pull requests into `main` and pushes to `main`): Betterleaks secret scanning, zizmor workflow analysis, dependency review (pull requests only), and `composer audit` with an Opengrep SAST scan (`--config auto`; which findings fail the check is set by the [organisation rule](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#static-analysis-sast)). GitHub secret scanning with push protection is also enabled for this repository.
 - Branch protection on `main` requires Skill Validation, Eval Validation, DCO and `All security checks` (the `gate` job of `security.yml`, which fails when Betterleaks, zizmor, dependency review, Composer Audit with Opengrep or CodeQL fails) to pass before a merge, and a repository ruleset blocks a merge on CodeQL security alerts of severity high or higher and on CodeQL alerts of level error; branch protection is not enforced for repository admins.
 
 ## License
