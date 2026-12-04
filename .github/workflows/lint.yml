@@ -14,7 +14,7 @@ permissions:
 jobs:
   validate:
     name: Skill Validation
-    uses: netresearch/skill-repo-skill/.github/workflows/validate.yml@main
+    uses: lufox-digital/skill-repo-skill/.github/workflows/validate.yml@main
     with:
       # Strictest level, the same level the pre-commit shellcheck hook uses by
       # default. The repository has no shell scripts today, so the step reports
