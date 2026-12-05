@@ -20,10 +20,6 @@
     "fluid",
     "breaking-changes"
   ],
-  "support": {
-    "issues": "https://github.com/lufox-digital/typo3-upgrade-effort-model-skill/issues",
-    "source": "https://github.com/lufox-digital/typo3-upgrade-effort-model-skill"
-  },
   "skills": [
     "./skills/typo3-upgrade-effort-model"
   ]
